@@ -8,7 +8,7 @@ I'm a Computer Science student passionate about full-stack development and artif
 
 # 🚀 Recent Projects
 
-**💰 [monee](https://github.com/rryayaw/monee)** -
+**💰 [monee.](https://github.com/rryayaw/monee)** -
 A private, local-first money ledger that runs entirely on your own computer, with no account and no cloud. Log spending and income, plan a monthly allowance, and arrange your dashboard the way you like. Available on npm: `npm install -g @rryayaw/monee`.
 
 **🌱 [TUNAS AI](https://github.com/TUNAS-AI)** - 
