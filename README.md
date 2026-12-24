@@ -6,6 +6,8 @@ Hi, I'm **Ray**! 👋
 
 I'm a Computer Science student passionate about full-stack development and artificial intelligence. I enjoy building practical, user-friendly applications, exploring intelligent solutions, and continuously improving my skills by solving real-world problems.
 
+🌐 **Portfolio:** [raydotcom.vercel.app](https://raydotcom.vercel.app)
+
 # 🚀 Recent Projects
 
 **💰 [monee.](https://github.com/rryayaw/monee)** -
